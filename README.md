@@ -35,27 +35,20 @@ I enjoy combining software development with cybersecurity to build applications 
 ## ⚡ Technical Skills
 
 ### 🌐 Web Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
-\</p>
+![Web Development](https://skillicons.dev/icons?i=html,css,js,react)
 
 ### ⚙️ Backend & Database
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,flask,sqlite](https://skillicons.dev/icons?i=python,flask,sqlite)" />
-\</p>
+![Backend & Database](https://skillicons.dev/icons?i=python,flask,sqlite)
 
 ### 💻 Programming & Development Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
-\</p>
+![Dev Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)
 
 ### 🔐 Cybersecurity & Security Tools
-
-\<p>   \<img src="[https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Nmap-214478?style=for-the-badge](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge](https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge)"/> \</p>
-
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge)
+![Nessus](https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge)
 ---
 
 ## 🚀 Featured Projects

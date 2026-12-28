@@ -68,15 +68,6 @@ Computer Science Engineering student specializing in **Cybersecurity**, focused 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=samarthlagad&theme=chartreuse-dark&hide_border=true&area=true&bg_color=0D1117&color=00FF88&line=00D9FF&point=00FF88" width="100%" alt="GitHub activity graph"/>
 </p>
 
-<details>
-<summary>Optional stats cards (enable if you self-host or commit SVGs via GitHub Actions)</summary>
-<br/>
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=samarthlagad&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthlagad&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Most used languages"/>
-</p>
-</details>
-
 ---
 
 ## 🤝 Connect

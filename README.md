@@ -2,7 +2,7 @@
   <img src="profile-banner.png" width="100%" alt="Samarth Lagad — Web Developer and Cybersecurity Enthusiast"/>
 </p>
 
-<h3 align="center">Building practical web apps by day. Breaking, auditing, and hardening them by night.</h3>
+<h3 align="center">I build web apps, try to break them, and usually learn something embarrassing along the way.</h3>
 
 <p align="center">
   <a href="https://github.com/samarthlagad">
@@ -12,33 +12,33 @@
     <img src="https://img.shields.io/badge/LinkedIn-samarthlagad-00d9ff?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
   </a>
   <img src="https://img.shields.io/badge/Focus-AppSec%20%26%20Full--Stack-0d1117?style=for-the-badge&labelColor=00ff88&color=0d1117" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-0d1117?style=for-the-badge&labelColor=00d9ff&color=0d1117" alt="Status"/>
+  <img src="https://img.shields.io/badge/Status-Still%20Figuring%20It%20Out-0d1117?style=for-the-badge&labelColor=00d9ff&color=0d1117" alt="Status"/>
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-Computer Science Engineering student specializing in **Cybersecurity**, focused on engineering resilient web applications and understanding application, network, and system attack surfaces from the inside out.
+CS engineering student specializing in **Cybersecurity**. Most of my time goes into shipping small web apps, poking at auth and input boundaries until something snaps, and patching the mess afterward.
 
-> `Build.` → `Break.` → `Secure.` → `Improve.`
+> `Build.` → `Break.` → `Fix.` → `Repeat.`
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <strong>💻 Full-Stack & Web</strong><br/>
-      HTML5, CSS3, JavaScript, React, Python, Flask, SQLite
+      <strong>💻 Web Stuff I Actually Use</strong><br/>
+      HTML, CSS, JS, React, Python, Flask, SQLite
     </td>
     <td valign="top" width="50%">
-      <strong>🔐 Offensive & Defensive Security</strong><br/>
-      Vulnerability assessment, OWASP Top 10, recon, secure SDLC
+      <strong>🔐 Security Rabbit Holes</strong><br/>
+      OWASP Top 10, vuln scans, recon, not shipping obvious bugs
     </td>
   </tr>
 </table>
 
 ---
 
-## ⚡ Tech Stack & Security Arsenal
+## ⚡ Stack & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,python,flask,sqlite,git,github,vscode,linux&theme=dark" alt="Development and Security Stack"/>
@@ -54,11 +54,11 @@ Computer Science Engineering student specializing in **Cybersecurity**, focused 
 
 ---
 
-## 🎯 Current Focus & Lab Tracks
+## 🎯 What I'm Messing With Lately
 
-- **Web & AppSec:** Auth flows, input validation, XSS/CSRF/SQLi remediation, threat modeling
-- **Network & Systems:** Linux administration, packet analysis, host/service enumeration, log triage
-- **Engineering Craft:** Clean Flask/React architectures, reproducible dev environments, automation
+- **Web & AppSec:** Sessions, validation, XSS/CSRF/SQLi fixes, and figuring out where devs trust user input too much
+- **Linux & Networks:** Packet captures, port scans, service quirks, reading logs without glazing over
+- **Day-to-Day Code:** Keeping Flask/React projects simple enough that I still understand them two weeks later
 
 ---
 
@@ -70,7 +70,7 @@ Computer Science Engineering student specializing in **Cybersecurity**, focused 
 
 ---
 
-## 🤝 Connect
+## 🤝 Hit Me Up
 
 <p align="center">
   <a href="https://github.com/samarthlagad">

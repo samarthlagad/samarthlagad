@@ -65,10 +65,6 @@ Computer Science Engineering student specializing in **Cybersecurity**, focused 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=samarthlagad&theme=chartreuse-dark&hide_border=true&background=0D1117" alt="GitHub contribution streak"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=samarthlagad&theme=chartreuse-dark&hide_border=true&area=true&bg_color=0D1117&color=00FF88&line=00D9FF&point=00FF88" width="100%" alt="GitHub activity graph"/>
 </p>
 

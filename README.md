@@ -2,17 +2,20 @@
 
 ### `Web Developer` • `Cybersecurity Enthusiast` • `Problem Solver`
 
-\<p align="center">
-&#x20; \<img src="assets/profile-banner.png" width="100%" alt="Samarth Lagad - Web Developer and Cybersecurity Enthusiast"/>
-\</p>
+<p align="center">
+  <img src="assets/profile-banner.png" width="100%" alt="Samarth Lagad - Web Developer and Cybersecurity Enthusiast"/>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/samarthlagad](https://github.com/samarthlagad)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-samarthlagad-00ff88?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-samarthlagad-00ff88?style=for-the-badge\&logo=github\&logoColor=black)"/>
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Web%20Development%20%26%20Cybersecurity-00d9ff?style=for-the-badge](https://img.shields.io/badge/Focus-Web%20Development%20%26%20Cybersecurity-00d9ff?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Always%20Learning-00ff88?style=for-the-badge](https://img.shields.io/badge/Status-Always%20Learning-00ff88?style=for-the-badge)"/>
-\</p>
+<p align="center">
+  <a href="https://github.com/samarthlagad">
+    <img src="https://img.shields.io/badge/GitHub-samarthlagad-00ff88?style=for-the-badge&logo=github&logoColor=black"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Web%20Development%20%26%20Cybersecurity-00d9ff?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-00ff88?style=for-the-badge"/>
+</p>
+
+---
+
 
 ---
 

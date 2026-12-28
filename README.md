@@ -3,7 +3,7 @@
 ### `Web Developer` • `Cybersecurity Enthusiast` • `Problem Solver`
 
 <p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Samarth Lagad - Web Developer and Cybersecurity Enthusiast"/>
+  <img src="profile-banner.png" width="100%" alt="Samarth Lagad - Web Developer and Cybersecurity Enthusiast"/>
 </p>
 
 <p align="center">

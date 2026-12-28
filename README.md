@@ -42,17 +42,6 @@ Computer Science Engineering student specializing in Cybersecurity, focused on b
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Summary | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **CyberReport** | Incident registration, severity assessment, evidence tracking, and audit dashboard | HTML, CSS, JS, Python, Flask, SQLite | [Repo](https://github.com/samarthlagad/CyberReport) |
-| **Portfolio** | Personal developer portfolio showcasing projects and background | See repo | [Repo](https://github.com/samarthlagad/Portfolio) |
-| **PRODASH** | Web-based task management system | HTML | [Repo](https://github.com/samarthlagad/PRODASH) |
-| **RBMS** | Restaurant billing and management workflow app | TypeScript | [Repo](https://github.com/samarthlagad/RBMS) |
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">

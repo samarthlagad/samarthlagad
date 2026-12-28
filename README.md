@@ -4,14 +4,11 @@
 
 <p align="center">
   <a href="https://github.com/samarthlagad">
-    <img src="https://img.shields.io/badge/GitHub-samarthlagad-00ff88?style=for-the-badge&logo=github&logoColor=black"/>
+    <img src="https://img.shields.io/badge/GitHub-samarthlagad-00ff88?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/badge/Focus-Web%20Development%20%26%20Cybersecurity-00d9ff?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-00ff88?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Web%20Development%20%26%20Cybersecurity-00d9ff?style=for-the-badge&logoColor=black" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-00ff88?style=for-the-badge&logoColor=black" alt="Status"/>
 </p>
-
----
-
 
 ---
 
@@ -34,21 +31,20 @@ I enjoy combining software development with cybersecurity to build applications 
 
 ## ⚡ Technical Skills
 
-### 🌐 Web Development
-![Web Development](https://skillicons.dev/icons?i=html,css,js,react)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="Web Development"/>
+  <img src="https://skillicons.dev/icons?i=python,flask,sqlite" alt="Backend and Database"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Development Tools"/>
+</p>
 
-### ⚙️ Backend & Database
-![Backend & Database](https://skillicons.dev/icons?i=python,flask,sqlite)
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge" alt="OWASP ZAP"/>
+  <img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge" alt="Nessus"/>
+</p>
 
-### 💻 Programming & Development Tools
-![Dev Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)
-
-### 🔐 Cybersecurity & Security Tools
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge)
-![Nessus](https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge)
 ---
 
 ## 🚀 Featured Projects
@@ -109,22 +105,22 @@ A software project focused on restaurant billing and management workflows.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=samarthlagad&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=samarthlagad\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&include_all_commits=true)" alt="GitHub statistics"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=samarthlagad&layout=compact&theme=chartreuse-dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=samarthlagad\&layout=compact\&theme=chartreuse-dark\&hide_border=true)" alt="Most used languages"/>
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=samarthlagad&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthlagad&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Most used languages"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=samarthlagad&theme=chartreuse-dark&hide_border=true](https://streak-stats.demolab.com?user=samarthlagad\&theme=chartreuse-dark\&hide_border=true)" alt="GitHub contribution streak"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=samarthlagad&theme=chartreuse-dark&hide_border=true" alt="GitHub contribution streak"/>
+</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=samarthlagad&theme=chartreuse-dark&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=samarthlagad\&theme=chartreuse-dark\&hide_border=true\&area=true)" width="100%" alt="GitHub activity graph"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samarthlagad&theme=chartreuse-dark&hide_border=true&area=true" width="100%" alt="GitHub activity graph"/>
+</p>
 
 ---
 
@@ -159,20 +155,19 @@ Areas I'm exploring:
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/samarthlagad](https://github.com/samarthlagad)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-00ff88?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-00ff88?style=for-the-badge\&logo=github\&logoColor=black)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/samarthlagad](https://www.linkedin.com/in/samarthlagad)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-00d9ff?style=for-the-badge&logo=linkedin&logoColor=black](https://img.shields.io/badge/LinkedIn-00d9ff?style=for-the-badge\&logo=linkedin\&logoColor=black)"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:samarth.r.lagad\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-00ff88?style=for-the-badge&logo=gmail&logoColor=black](https://img.shields.io/badge/Email-00ff88?style=for-the-badge\&logo=gmail\&logoColor=black)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/samarthlagad">
+    <img src="https://img.shields.io/badge/GitHub-00ff88?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/samarthlagad">
+    <img src="https://img.shields.io/badge/LinkedIn-00d9ff?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:samarth.r.lagad@gmail.com">
+    <img src="https://img.shields.io/badge/Email-00ff88?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile!\</b>
-&#x20; \<br/>
-&#x20; \<i>Keep learning. Keep building. Keep securing. 🚀\</i>
-\</p>
+<p align="center">
+  <b>Thanks for visiting my profile!</b><br/>
+  <i>Keep learning. Keep building. Keep securing. 🚀</i>
+</p>

@@ -14,16 +14,11 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Computer Science Engineering student specializing in Cybersecurity, passionate about developing web applications, exploring information security, and solving real-world technical problems.
+Computer Science Engineering student specializing in Cybersecurity, focused on building practical web applications and exploring application, network, and system security.
 
-I enjoy combining software development with cybersecurity to build applications that are functional, efficient, and secure.
-
-- 💻 Exploring **Web Development and Full-Stack Engineering**
-- 🔐 Learning **Cybersecurity, Ethical Hacking and Application Security**
-- 🛠️ Building practical projects and experimenting with technologies
-- 🌐 Interested in **Secure Software Development and Network Security**
-- 🧠 Improving my programming and problem-solving skills
-- 🎯 Working towards becoming a well-rounded **Security Engineer**
+- 💻 **Full-Stack & Web:** HTML, CSS, JavaScript, React, Python, Flask, SQLite
+- 🔐 **Security:** Ethical hacking fundamentals, vulnerability assessment, OWASP Top 10, secure software design
+- 🛠️ **Workflow:** Git, GitHub, VS Code, Linux
 
 > **Build. Break. Secure. Improve.**
 
@@ -49,111 +44,45 @@ I enjoy combining software development with cybersecurity to build applications 
 
 ## 🚀 Featured Projects
 
-### 01. CyberReport
-
-**Cybersecurity Incident Management & Reporting Platform**
-
-A web-based platform designed to manage security incidents, track investigations, assess severity, and maintain incident records.
-
-- Incident registration and management
-- Automated severity assessment
-- Evidence management
-- Investigation and audit tracking
-- Security-focused dashboard
-
-**Tech:** HTML, CSS, JavaScript, Python, Flask, SQLite
-
-[View Repository](https://github.com/samarthlagad/CyberReport)
-
----
-
-### 02. Portfolio
-
-**Personal Developer Portfolio**
-
-A personal platform to showcase my technical skills, development projects, and professional journey.
-
-**Tech:** See repository for implementation details.
-
-[View Repository](https://github.com/samarthlagad/Portfolio)
-
----
-
-### 03. PRODASH
-
-**Task Management System**
-
-A task management project focused on organizing and managing tasks through a web interface.
-
-**Tech:** HTML
-
-[View Repository](https://github.com/samarthlagad/PRODASH)
-
----
-
-### 04. RBMS
-
-**Restaurant Bill Management System**
-
-A software project focused on restaurant billing and management workflows.
-
-**Tech:** TypeScript
-
-[View Repository](https://github.com/samarthlagad/RBMS)
+| Project | Summary | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **CyberReport** | Incident registration, severity assessment, evidence tracking, and audit dashboard | HTML, CSS, JS, Python, Flask, SQLite | [Repo](https://github.com/samarthlagad/CyberReport) |
+| **Portfolio** | Personal developer portfolio showcasing projects and background | See repo | [Repo](https://github.com/samarthlagad/Portfolio) |
+| **PRODASH** | Web-based task management system | HTML | [Repo](https://github.com/samarthlagad/PRODASH) |
+| **RBMS** | Restaurant billing and management workflow app | TypeScript | [Repo](https://github.com/samarthlagad/RBMS) |
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=samarthlagad&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthlagad&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Most used languages"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=samarthlagad&theme=chartreuse-dark&hide_border=true" alt="GitHub contribution streak"/>
 </p>
-
----
-
-## 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=samarthlagad&theme=chartreuse-dark&hide_border=true&area=true" width="100%" alt="GitHub activity graph"/>
 </p>
 
----
+<!--
+Optional live cards (unreliable on shared Vercel instances due to rate limits;
+prefer a self-hosted instance or a GitHub Action committing static SVGs):
 
-## 🔐 Cybersecurity Journey
-
-I'm continuously developing my understanding of cybersecurity through hands-on learning and practical experimentation.
-
-Areas I'm exploring:
-
-- Network Security
-- Linux and System Administration
-- Vulnerability Assessment
-- Web Application Security
-- OWASP Top 10
-- Penetration Testing Fundamentals
-- Security Monitoring and Analysis
-
-**Tools I'm practicing with:** Kali Linux, Nmap, Wireshark, OWASP ZAP and Nessus.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=samarthlagad&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthlagad&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Most used languages"/>
+</p>
+-->
 
 ---
 
-## 🎯 Current Focus
+## 🔐 Focus & Learning
 
-- Improving frontend and backend development skills.
-- Building secure and practical web applications.
-- Learning vulnerability discovery and security testing.
-- Strengthening networking and Linux fundamentals.
-- Developing better problem-solving skills.
-- Working on projects that combine development and cybersecurity.
+- **Security:** Network security, Linux administration, vulnerability assessment, OWASP Top 10, penetration testing fundamentals, security monitoring
+- **Engineering:** Secure web apps, frontend/backend craft, systematic problem-solving
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect
 
 <p align="center">
   <a href="https://github.com/samarthlagad">
@@ -165,9 +94,4 @@ Areas I'm exploring:
   <a href="mailto:samarth.r.lagad@gmail.com">
     <img src="https://img.shields.io/badge/Email-00ff88?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
   </a>
-</p>
-
-<p align="center">
-  <b>Thanks for visiting my profile!</b><br/>
-  <i>Keep learning. Keep building. Keep securing. 🚀</i>
 </p>
